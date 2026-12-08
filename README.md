@@ -19,6 +19,6 @@ Para ajustar o jogo, execute `docker compose stop`, edite `app/server.properties
 
 O volume nomeado `world-data` guarda o mundo e os dados dos jogadores. Use `docker compose down` para desligar e `docker compose up -d` para retomar. A opção `down -v` apaga o volume e o mundo.
 
-## Imagem no GitLab
+## Imagem no GitHub
 
-O job `build-image` constrói a imagem e publica no Container Registry do projeto com a tag do SHA completo do commit. Consulte **Build → Pipelines** para acompanhar o build e **Deploy → Container Registry** para localizar a imagem.
+Cada push na branch `main` aciona o workflow **Build Minecraft image**. O GitHub Actions constrói a imagem e a publica no GitHub Container Registry como `ghcr.io/jairomr/minecraft-server:<sha-completo-do-commit>`. O histórico dos builds fica na aba **Actions**.
