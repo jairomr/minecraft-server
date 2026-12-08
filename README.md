@@ -21,4 +21,4 @@ O volume nomeado `world-data` guarda o mundo e os dados dos jogadores. Use `dock
 
 ## Imagem no GitHub
 
-Cada push na branch `main` aciona o workflow **Build Minecraft image**. O GitHub Actions constrói a imagem e a publica no GitHub Container Registry como `ghcr.io/jairomr/minecraft-server:<sha-completo-do-commit>`. O histórico dos builds fica na aba **Actions**.
+Cada push na branch `main` aciona o workflow **Build Minecraft image**. O GitHub Actions constrói a imagem e a publica no GitHub Container Registry como `ghcr.io/jairomr/minecraft-server:<sha-completo-do-commit>`. A mesma imagem da `main` também recebe a tag `latest`. O histórico dos builds fica na aba **Actions**.
